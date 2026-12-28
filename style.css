@@ -52,4 +52,149 @@ h1 { font-family: 'Great Vibes', cursive; font-weight: 400; font-size: clamp(42p
 .sketch { position: absolute; bottom: 95px; font-size: 40px; color: #8ca9c2; font-style: italic; text-align: center; transform: rotate(-10deg); }.sketch small { font-size: 12px; }.sketch-left { left: 35px; }.sketch-right { right: 35px; color: #c8a66e; transform: rotate(10deg); }
 .close-letter { display: block; margin: 35px auto 0; border: 0; background: transparent; color: #9b8172; font: italic 17px 'Cormorant Garamond', serif; cursor: pointer; }
 footer { margin-top: 45px; font-size: 13px; font-style: italic; color: #a58c7b; text-align: center; }
-@media (max-width: 600px) { .music-note { top: 55px; right: 15px; } .music-note span { display: none; } .letter { min-height: auto; padding: 45px 28px; } .poem { font-size: 19px; } .poem br { display: none; } .decoration, .sketch { opacity: .45; } .scene:before { letter-spacing: .4em; } }
+/* Phone layout */
+@media (max-width: 600px) {
+  .scene {
+    min-height: 100svh;
+    justify-content: flex-start;
+    padding: 105px 14px 30px;
+  }
+
+  .scene:before {
+    top: 18px;
+    font-size: 15px;
+    letter-spacing: .35em;
+  }
+
+  .music-note {
+    top: 48px;
+    right: 14px;
+    font-size: 18px;
+  }
+
+  .music-note span {
+    display: none;
+  }
+
+  .intro {
+    width: 100%;
+  }
+
+  h1 {
+    font-size: clamp(38px, 11vw, 54px);
+    line-height: 1.1;
+  }
+
+  .subtitle {
+    font-size: 18px;
+    padding: 0 8px;
+    margin-bottom: 22px;
+  }
+
+  .envelope-button {
+    padding: 12px 0;
+    max-width: 100%;
+  }
+
+  .envelope {
+    width: min(340px, 86vw);
+    height: auto;
+    aspect-ratio: 390 / 245;
+  }
+
+  .seal {
+    width: 42px;
+    height: 42px;
+    font-size: 24px;
+  }
+
+  .stamp {
+    width: 48px;
+    height: 56px;
+    font-size: 20px;
+  }
+
+  .letter-wrap {
+    width: 100%;
+  }
+
+  .letter {
+    min-height: auto;
+    padding: 48px 22px;
+    overflow-wrap: anywhere;
+  }
+
+  .letter:before {
+    inset: 8px;
+  }
+
+  .letter-top {
+    font-size: 10px;
+    letter-spacing: .12em;
+    margin-bottom: 24px;
+  }
+
+  .poem {
+    font-size: clamp(17px, 4.7vw, 20px);
+    line-height: 1.55;
+  }
+
+  /* Keep the poem's intentional line breaks on mobile */
+  .poem br {
+    display: initial;
+  }
+
+  .poem h2 {
+    font-size: clamp(36px, 10vw, 46px);
+  }
+
+  .signature {
+    font-size: 29px;
+  }
+
+  .decoration {
+    opacity: .22;
+    pointer-events: none;
+  }
+
+  .flower {
+    font-size: 30px;
+  }
+
+  .star {
+    font-size: 23px;
+  }
+
+  .heart {
+    font-size: 27px;
+  }
+
+  .sketch {
+    display: none;
+  }
+
+  .close-letter {
+    margin-top: 25px;
+    font-size: 16px;
+  }
+
+  footer {
+    margin-top: 28px;
+    padding: 0 10px;
+  }
+}
+
+/* Very narrow phones */
+@media (max-width: 360px) {
+  .letter {
+    padding: 42px 17px;
+  }
+
+  .poem {
+    font-size: 16px;
+  }
+
+  .letter-top {
+    letter-spacing: .08em;
+  }
+}
